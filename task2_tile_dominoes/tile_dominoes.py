@@ -65,11 +65,14 @@ def tileDominoes(n, missing1, missing2):
 
 # Example test cases
 if __name__ == "__main__":
-    # Test 1: 4x4 board, valid tiling
+    # Test 1: 4x4 board, opposite-color squares missing -> valid
     print("Test 1 (4x4):", tileDominoes(4, (0, 0), (3, 2)))
 
-    # Test 2: 2x2 board, opposite corners missing -> valid
-    print("Test 2 (2x2):", tileDominoes(2, (0, 0), (1, 1)))
+    # Test 2: 2x2 board, adjacent opposite-color squares missing -> valid
+    print("Test 2 (2x2):", tileDominoes(2, (0, 0), (0, 1)))
 
-    # Test 3: 8x8 maximum board size, opposite corners missing -> valid
-    print("Test 3 (8x8):", tileDominoes(8, (0, 0), (7, 7)))
+    # Test 3: 8x8 maximum board size, opposite-color squares missing -> valid
+    print("Test 3 (8x8):", tileDominoes(8, (0, 0), (7, 6)))
+
+    # Test 4: 3x3 odd board size, opposite-color squares missing -> impossible
+    print("Test 4 (3x3):", tileDominoes(3, (0, 0), (0, 1)))
