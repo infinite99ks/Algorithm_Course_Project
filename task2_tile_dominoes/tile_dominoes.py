@@ -38,7 +38,7 @@ def tileDominoes(n, missing1, missing2):
                         occupied[r][c] = False
                         occupied[r][c + 1] = False
 
-                    # 2. Try placing a vertical domino: (r, c) and (r + 1, c)
+                    # Try placing a vertical domino: (r, c) and (r + 1, c)
                     if r + 1 < n and not occupied[r + 1][c]:
                         occupied[r][c] = True
                         occupied[r + 1][c] = True
